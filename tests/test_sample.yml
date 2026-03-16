@@ -1,0 +1,9 @@
+models:
+  - name: m_cust_info
+    columns:
+      - name: customer_id
+        tests:
+          - not_null
+          - unique
+        
+        
